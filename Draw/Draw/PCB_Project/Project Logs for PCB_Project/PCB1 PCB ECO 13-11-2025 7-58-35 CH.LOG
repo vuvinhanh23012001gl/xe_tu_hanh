@@ -1,0 +1,9 @@
+Change Component Footprint: Designator=C12 Old Footprint=tu hoa 18mm New Footprint=tu hoa 5mm
+Change component parameters: Designator = "C12" ("C12"); Footprint = "tu hoa 18mm"; UniqueID = "\VUHBXELO" ("\VUHBXELO")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001347"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 100uF 16V 5x7MM"; VariantName = "[No Variations]"
+Added Room: Name=Sheet

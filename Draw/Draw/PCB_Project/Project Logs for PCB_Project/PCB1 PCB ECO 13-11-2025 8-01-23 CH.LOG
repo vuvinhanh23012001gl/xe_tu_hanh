@@ -1,0 +1,10 @@
+Change Component Footprint: Designator=C9 Old Footprint=tu hoa 4mm New Footprint=tu hoa 5mm
+Change Component Comment : Designator=C9 Old Comment=10uF New Comment=100uF
+Change component parameters: Designator = "C9" ("C9"); Footprint = "tu hoa 4mm"; UniqueID = "\QQRPNBYC" ("\QQRPNBYC")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "C?m"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH001347"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "T? Hóa 100uF 16V 5x7MM"; VariantName = "[No Variations]"
+Added Room: Name=Sheet

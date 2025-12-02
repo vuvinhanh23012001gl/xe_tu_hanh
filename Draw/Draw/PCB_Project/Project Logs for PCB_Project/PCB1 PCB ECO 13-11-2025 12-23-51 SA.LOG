@@ -1,0 +1,5 @@
+Change Component Designator: OldDesignator=Power_In  NewDesignator=Power_Input
+Added Pin To Net: NetName=7V4 Pin=C1-P
+Added Pin To Net: NetName=7V4 Pin=C2-1
+Added Pin To Net: NetName=GND Pin=Power_Input-1
+Added Room: Name=Sheet

@@ -1,0 +1,5 @@
+@media (max-width: 991px) and (min-width: 600px) {
+  #test{
+    color: red;
+  }
+}

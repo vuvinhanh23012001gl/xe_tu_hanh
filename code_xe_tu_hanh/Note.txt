@@ -1,0 +1,24 @@
+ Chay 4 task :
+1. Task đọc cảm biến — SensorTask
+Chức năng:
+Đọc HC-SR04 (siêu âm) → tính khoảng cách
+Đọc cảm biến IR
+Lưu dữ liệu vào biến chung hoặc queue để các task khác lấy
+
+2.2. Task điều khiển chuyển động — MotorControlTask
+Nhận dữ liệu tránh vật cản từ SensorTask
+Tính toán tốc độ/trạng thái xe
+Gửi tín hiệu PWM / GPIO tới TB6612FNG
+Mức ưu tiên: Cao (3)
+
+3. Task Wi-Fi & WebServer/Socket — WifiTask
+Kết nối Wi-Fi
+Nhận lệnh bật/tắt, Start/Stop từ điện thoại
+Gửi dữ liệu cảm biến lên UI Web
+Có thể chạy dưới dạng AsyncWebServer hoặc socket
+Mức ưu tiên: Thấp – Trung bình (1–2)
+
+5. Task LED/Buzzer hiển thị — StatusTask
+Nháy LED theo mode
+Bật còi khi vật cản < X cm
+Báo hiệu xe đang chạy / dừng

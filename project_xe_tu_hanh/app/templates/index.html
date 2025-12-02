@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <link  rel="stylesheet" href="../static/css/index_PC.css">
+  <link  rel="stylesheet" href="../static/css/index_TABLET.css">
+  <link  rel="stylesheet" href="../static/css/index_MOBILE.css">
+  <link rel="icon" type="image/x-icon" href="../static/icon/icon_haui.png">
+  <!-- <script src="../static/socket_cdn/cdn.js"></script> -->
+   <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+  <title>Control Xe Tự Hành</title>
+</head>
+<body>
+  <header>
+    <h1>Quản lý và điều khiển động xe tự hành</h1>
+  </header>
+    <main>
+    <div class ="split-control"> 
+      <div class="status-control">
+          <div id="mode">
+            <p class = "label_show" >Chế độ</p>
+            <label class="item-show">
+                <input type="radio" name="mode" value="aroud" id="radio-aroud">
+                <div class="radio-card">
+                    Di chuyển tự do
+                </div>
+            </label>
+
+            <label class="item-show">
+                <input type="radio" name="mode" value="on-aroud" id="radio-on-aroud">
+                <div class="radio-card">
+                    Di chuyển trên đường ray
+                </div>
+            </label>
+
+            <label class="item-show">
+                <input type="radio" name="mode" value="control" id="radio-control">
+                <div class="radio-card">
+                    Di chuyển bảng điều khiển
+                </div>
+            </label>
+          </div>
+
+
+        <div id="status-sensor">
+            <p class = "label_show">Trạng thái cảm biến</p>
+            <div class="sensor">
+                <p>Line 5</p>
+                <p id="line5-status">--</p>
+            </div>
+                        <div class="sensor">
+                <p>Line 4</p>
+                <p id="line4-status">--</p>
+            </div>
+                        <div class="sensor">
+                <p>Line 3</p>
+                <p id="line3-status">--</p>
+            </div>
+                        <div class="sensor">
+                <p>Line 2</p>
+                <p id="line2-status">--</p>
+            </div>
+              <div class="sensor">
+                <p>Line 1</p>
+                <p id="line1-status">--</p>
+            </div>
+
+            <div class="sensor">
+                <p>Cảm biến IR:</p>
+                <p id="ir-status">--</p>
+            </div>
+
+            <div class="sensor">
+                <p>Cảm biến khoảng cách:</p>
+                <p id="distance-cm">--</p>
+            </div>
+        </div>
+
+      </div>
+        <div class="page">
+          <div class="circle-wrap" id="circleWrap" aria-hidden="false">
+            <!-- buttons positioned absolutely inside circle -->
+            <button class="dir-btn up" data-dir="up" aria-label="Lên">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 4l8 8H4z"/></svg>
+            </button>
+
+            <button class="dir-btn right" data-dir="right" aria-label="Phải">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M20 12L12 4v16z"/></svg>
+            </button>
+
+            <button class="dir-btn down" data-dir="down" aria-label="Xuống">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M12 20l-8-8h16z"/></svg>
+            </button>
+
+            <button class="dir-btn left" data-dir="left" aria-label="Trái">
+              <svg viewBox="0 0 24 24" class="icon"><path d="M4 12l8 8V4z"/></svg>
+            </button>
+
+            <!-- trung tâm (status) -->
+            <div class="center" id="centerLabel"></div>
+          </div>
+          
+      </div>
+  </div>
+<div class="split log">
+    <p>Bảng log</p>
+
+    <!-- Select chọn ngày -->
+    <div class="log-date-select">
+        <label for="log-date">Chọn ngày:</label>
+        <select id="log-date">
+            <option value="">-- Chọn ngày --</option>
+        </select>
+    </div>
+
+    <!-- Khung hiển thị log -->
+    <div id="log-viewer" class="log-viewer">
+        <p>Chưa có dữ liệu log...</p>
+    </div>
+</div>
+  </main>
+</body>
+  <script src="../static/js/control.js"></script>
+</html>
